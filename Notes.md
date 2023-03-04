@@ -38,14 +38,21 @@
 * A computer asks the entire network for the computer with a specific IP address to respond with their MAC address, usually for further communication
 
 # Configuration
+## Routers
 * Router config needs to be saved for the settings to be the same after it restarts
 * Router config can be saved by pressing the `save NVRAM` button in the config menu
 * Router ports need to be turned on for them to work, this can be done in the port menu on the top right
+* Serial connections between routers act as their own subnetwork
+* For RIP, add the network ID of the overall network, not the network of the specific router
+* Since the first and last IPs in a subnetwork can't be used for hosts, the router takes the first host ID and end devices have to start at the third
+
+## Other
 * you can check the MAC address table by going into the CLI submenu of the switch and typing show mac-address-table
 * Default Gateway can be set in Config > Settings in the device menu
 * IP and subnet mask of interfaces on a multi-layer switch can be set in the port name menu in config
 
 # Misc notes
+* Make sure IP addresses are all correct if something doesn't work
 * Simulation mode in Packet Tracer is enabled at the bottom right corner of the screen
 * Filters in Simulation mode are set with the edit filters button in the bottom left corner of the screen on the right
 * Simulation mode can be used to watch network traffic
