@@ -52,6 +52,8 @@
 * IP and subnet mask of interfaces on a multi-layer switch can be set in the port name menu in config
 
 # Misc notes
+* VLSM - Variable Length Subnet Mask
+  * Used to create subnets of different sizes in the same network
 * Make sure IP addresses are all correct if something doesn't work
 * Simulation mode in Packet Tracer is enabled at the bottom right corner of the screen
 * Filters in Simulation mode are set with the edit filters button in the bottom left corner of the screen on the right
