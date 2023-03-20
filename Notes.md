@@ -56,7 +56,7 @@
 * For RIP, add the network ID of the overall network, not the network of the specific router
 * Since the first and last IPs in a subnetwork can't be used for hosts, the router takes the first host ID and end devices have to start at the third
 
-## Other
+## Non-Router Configuration
 * you can check the MAC address table by going into the CLI submenu of the switch and typing show mac-address-table
 * Default Gateway can be set in Config > Settings in the device menu
 * IP and subnet mask of interfaces on a multi-layer switch can be set in the port name menu in config
