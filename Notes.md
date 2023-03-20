@@ -48,7 +48,7 @@
 * Entering static routes can be done in the command line of a router with the command  
 `{Router Name}(config)#ip route {Target Network} {Subnet Mask} {Next Hop}`
   * This must be done in config mode, to reach config mode enter `enable` and then `config terminal`
-### Other
+### Other Router Config
 * Router config needs to be saved for the settings to be the same after it restarts
 * Router config can be saved by pressing the `save NVRAM` button in the config menu
 * Router ports need to be turned on for them to work, this can be done in the port menu on the top right
