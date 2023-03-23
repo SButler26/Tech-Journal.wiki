@@ -1,10 +1,10 @@
 # Commands
-* ping: tests connection to another computer
-* ipconfig: shows ip address and other network information with /all added to it
-* tracert: shows the route the connection takes
-* nslookup: shows the ip addresses assigned to a specific system
-* arp -d to drop the ARP table
-* arp -a to display the ARP table
+* `ping`: tests connection to another computer
+* `ipconfig`: shows ip address and other network information with /all added to it
+* `tracert`: shows the route the connection takes
+* `nslookup`: shows the ip addresses assigned to a specific system
+* `arp -d`: drops the ARP table
+* `arp -a`: displays the ARP table
 
 # Protocols
 ## OSI (Open Systems Interconnection)
@@ -48,6 +48,17 @@
 * Entering static routes can be done in the command line of a router with the command  
 `{Router Name}(config)#ip route {Target Network} {Subnet Mask} {Next Hop}`
   * This must be done in config mode, to reach config mode enter `enable` and then `config terminal`
+### Dynamic Routes (RIP routing)
+* RIP routing works by sending the networks each router is connected to to all other connected routers, letting them create a path to reach connected networks
+  * There is a maximum route length of 15 hops to avoid loops
+* To use RIP you need to enable it on the router and input the directly connected networks
+  * To enable RIPv2:
+    * click CLI in the router menu and hit enter to open the command line, it should show `R2>`
+    * Enter `enable` to get it to show `R2#`
+    * Enter `config` to get it to show `R2 (config)#`
+    * Enter `router rip` to enter the rip config, it should show `R2 (config-router)#`
+  * To input directly connected networks type `network {Network ID}` into the menu when it says `R2 (config-router)#`
+* the command `show ip route` in the `R2#` state shows all reachable networks
 ### Other Router Config
 * Router config needs to be saved for the settings to be the same after it restarts
 * Router config can be saved by pressing the `save NVRAM` button in the config menu
@@ -57,7 +68,7 @@
 * Since the first and last IPs in a subnetwork can't be used for hosts, the router takes the first host ID and end devices have to start at the third
 
 ## Non-Router Configuration
-* you can check the MAC address table by going into the CLI submenu of the switch and typing show mac-address-table
+* you can check the MAC address table by going into the CLI submenu of a switch and typing `show mac-address-table`
 * Default Gateway can be set in Config > Settings in the device menu
 * IP and subnet mask of interfaces on a multi-layer switch can be set in the port name menu in config
 
