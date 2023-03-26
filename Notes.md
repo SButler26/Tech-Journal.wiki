@@ -53,12 +53,12 @@
   * There is a maximum route length of 15 hops to avoid loops
 * To use RIP you need to enable it on the router and input the directly connected networks
   * To enable RIPv2:
-    * click CLI in the router menu and hit enter to open the command line, it should show `R2>`
-    * Enter `enable` to get it to show `R2#`
-    * Enter `config` to get it to show `R2 (config)#`
-    * Enter `router rip` to enter the rip config, it should show `R2 (config-router)#`
-  * To input directly connected networks type `network {Network ID}` into the menu when it says `R2 (config-router)#`
-* the command `show ip route` in the `R2#` state shows all reachable networks
+    * click CLI in the router menu and hit enter to open the command line, it should show `{Router Name}>`
+    * Enter `enable` to get it to show `{Router Name}#`
+    * Enter `config` to get it to show `{Router Name} (config)#`
+    * Enter `router rip` to enter the rip config, it should show `{Router Name} (config-router)#`
+  * To input directly connected networks type `network {Network ID}` into the menu when it says `{Router Name} (config-router)#`
+* the command `show ip route` in the `{Router Name}#` state shows all reachable networks
 ### Other Router Config
 * Router config needs to be saved for the settings to be the same after it restarts
 * Router config can be saved by pressing the `save NVRAM` button in the config menu
