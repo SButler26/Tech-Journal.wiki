@@ -38,6 +38,21 @@
 * A computer asks the entire network for the computer with a specific IP address to respond with their MAC address, usually for further communication
 
 # Configuration
+## VLAN Setup
+* Using the GUI
+  * Go to the `VLAN Database` menu on the switch
+  * Enter an unused number and a name to call the VLAN and add it to the database
+  * Go to the port(s) you want to be on the VLAN
+  * Select `Access` mode on the left and the VLAN you want the port to be in on the right
+  * Set any ports being used for outward communication from VLANs and set them to `Trunk` mode
+* Using CLI
+  * In command line get to the `{Switch Name} (Config)#` prompt
+  * Enter `vlan {VLAN number}` then `name {VLAN name}`
+  * Exit back out to the `{Switch Name} (Config)#` prompt
+  * Enter `int {Port ID}`
+    * Enter `switchport mode access` and `switchport access vlan {VLAN number}` for the ports you want to be on the VLAN
+    * Enter `switchport mode trunk` for the ports being used for outward communication
+
 ## Routers
 ### Static Routes
 * Static routes tell the router where to send data to reach a certain network, they require
