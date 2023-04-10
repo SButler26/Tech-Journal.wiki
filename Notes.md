@@ -7,6 +7,13 @@
 * `arp -a`: displays the ARP table
 
 # Protocols
+## DHCP
+* DORA
+  * Discovery
+  * Offer
+  * Request
+  * Acknowledgement
+
 ## OSI (Open Systems Interconnection)
 ### Physical
 * Encoding of information
